@@ -1,0 +1,3 @@
+Đã là kênh thông tin chia sẻ về lĩnh vực bất động sản, Landcenter luôn muốn mang đến cho khách hàng nhiều sự đa dạng về chủ đề. Tuy nhiên yếu tố trọng tâm chắc chắn phải là về thị trường nhà đất cùng những biến động mới nhất. Từ đó đưa ra nhận định cũng như lời khuyên dành cho khách hàng đang có nhu cầu mua nhà hoặc có ý định đầu tư sinh lời từ lĩnh vực này. 
+
+Xem thêm thông tin dự án mới của Landcenter tại: [https://vi-vn.facebook.com/landcenter.vn/](https://vi-vn.facebook.com/landcenter.vn/)
