@@ -1,0 +1,4 @@
+Kiếm tiền ngay khi mua chính là bí quyết quan trọng cho những dân có điều kiện kinh tế hạn hẹp. Nó được hiểu là luôn mua với giá thấp hơn thị trường. Sai lầm của hầu hết mọi người chính là thường mua bằng giá thị trường và hy vọng tương lại sẽ lên giá. Nhưng đôi khi sau khi mua xong, thị trường đi lên bạn có thể kiếm lãi khi bán. Đối với tư duy đầu tư thông minh và an toàn chính là lãi ngay khi mua. Kể cả thị trường đi lên hay đi xuống bạn có thể kiếm tiền nếu có tư duy này. Với thị trường đi xuống, bạn chỉ cần chọn khu vực thanh khoản mua rẻ và bán cũng rẻ mà thôi.
+
+Muốn biết thêm bí quyết hãy hỏi tại đây:
+https://www.scoop.it/topic/landcenter/
