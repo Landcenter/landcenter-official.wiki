@@ -1,0 +1,4 @@
+Bạn cần quan tâm đến những tiềm năng lớn tại những thị trường mới nổi như bất động sản để bạn có thể nắm chắc rồi tự tạo cơ hội để đầu tư phát triển. Bởi lẽ đó nên các nhà đầu tư sẽ chuyên tâm tìm kiếm những thị trường có nhiều tiềm năng phát triển hơn, những yếu tố mà thị trường mới nổi đang sở hữu lại hoàn toàn đáp ứng được nhu cầu này: sự phát triển dân số, sự gia tăng trong tài sản và nhu cầu lớn dành cho bất động sản trên mọi phân khúc. Đồng tiền tại các thị trường này cũng đang ở mức gần như thấp nhất mọi thời đại, khiến giá cả các sản phẩm bất động sản trở nên hợp lý về giá hơn. 
+
+Nhận thông tin thị trường từ địa chỉ bên dưới:
+https://vk.com/landcenter
