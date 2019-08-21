@@ -1,0 +1,4 @@
+Theo xu hướng phát triển của thị trường bất động sản, có rất nhiều nhà đầu tư không chỉ trong nước mà còn ngoài nước đang cân nhắc và sẵn sàng tham gia đầu tư nếu có uy tín tốt. Ở đây, lợi thế của các chủ đầu tư trong nước rất quan trọng đó là sự thông hiểu về thị trường, nắm được hệ thống hành lang pháp lý, danh mục các bất động sản đã được xác lập, trong khi các nhà đầu tư nước ngoài thì với tiềm lực về vốn và kinh nghiệm phát triển dự án. Những điều này kết hợp lại sẽ làm gia tăng giá trị dự án bất động sản trong tương lai.
+
+Cùng học hỏi và phát triển kiến thức tại:
+https://twitter.com/landcenterreal
